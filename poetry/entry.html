@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/poetry/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="阅读已整理的诗词曲鉴赏文，按文集分篇预览。">
+    <meta name="keywords" content="zhangbo, 张博, 诗词, 宋词, 宋诗, 元曲, 赏析">
+    <meta name="robots" content="index, follow">
+    <title>诗词赏析 | 张博</title>
+    <script crossorigin="">import('/poetry/jse/index-index-DONwDb-1.js').finally(() => {
+            
+    const qiankunLifeCycle = window.moudleQiankunAppLifeCycles && window.moudleQiankunAppLifeCycles['poetry'];
+    if (qiankunLifeCycle) {
+      window.proxy.vitemount((props) => qiankunLifeCycle.mount(props));
+      window.proxy.viteunmount((props) => qiankunLifeCycle.unmount(props));
+      window.proxy.vitebootstrap(() => qiankunLifeCycle.bootstrap());
+      window.proxy.viteupdate((props) => qiankunLifeCycle.update(props));
+    }
+  
+          })</script>
+    <link rel="modulepreload" crossorigin="" href="/poetry/js/rolldown-runtime-CIMjf7vo.js">
+    <link rel="modulepreload" crossorigin="" href="/poetry/js/react-vendor-xqPLROuK.js">
+    <link rel="modulepreload" crossorigin="" href="/poetry/js/vendor-Byfq_cDb.js">
+    <link rel="stylesheet" crossorigin="" href="/poetry/css/vendor-DSGyN-cr.css">
+    <link rel="stylesheet" crossorigin="" href="/poetry/css/index-CccboOTA.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  
+
+<script>
+  const createDeffer = (hookName) => {
+    const d = new Promise((resolve, reject) => {
+      window.proxy && (window.proxy[`vite${hookName}`] = resolve)
+    })
+    return props => d.then(fn => fn(props));
+  }
+  const bootstrap = createDeffer('bootstrap');
+  const mount = createDeffer('mount');
+  const unmount = createDeffer('unmount');
+  const update = createDeffer('update');
+
+  ;(global => {
+    global.qiankunName = 'poetry';
+    global['poetry'] = {
+      bootstrap,
+      mount,
+      unmount,
+      update
+    };
+  })(window);
+</script></body></html>
